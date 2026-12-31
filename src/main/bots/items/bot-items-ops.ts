@@ -65,6 +65,7 @@ const BOT_ITEMS_WRITE_OPS = [
   'ownerComment',
   'ownerStatus',
   'ownerSnooze',
+  'ownerEdit',
   'markMailSent',
   'prWatchArm',
   'prWatchUpdate',

@@ -224,6 +224,7 @@ export type BotRpcResults = {
     nextCursor?: string
   }
   'bots.items.owner.comment': { eventId: string | null }
+  'bots.items.owner.edit': { uid: string; eventId: string | null; unchanged: boolean }
   'bots.items.owner.list': BotItemsListRead
   'bots.items.owner.mark': {
     marks: Record<string, BotItemActivityMark>
